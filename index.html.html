@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For My Jaanu Junni 🌷</title>
+<style>
+:root{--pink:#f5a9c2;--deep:#d96f98;--cream:#fff0d5;--green:#56875d}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,serif;color:#8c5268}
+body{overflow-x:hidden;background:radial-gradient(ellipse at 50% 35%,#fff 0,#fff8fb 42%,#fce8f0 100%);min-height:100vh}
+body:before,body:after{content:"";position:fixed;border-radius:50%;filter:blur(55px);opacity:.45;pointer-events:none}
+body:before{width:240px;height:240px;background:#ffd5e4;top:5%;left:-90px}
+body:after{width:260px;height:260px;background:#ffe9c9;right:-110px;bottom:0}
+main{position:relative;z-index:1;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:36px 16px 30px;text-align:center}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#c47b96;margin-top:8px}
+h1{font-size:clamp(29px,6vw,48px);font-weight:400;margin:12px 0 4px;color:#a95778}
+.subtitle{font-size:15px;color:#bd8499;margin:0}
+.stage{width:min(94vw,540px);height:min(66vh,540px);min-height:390px;display:grid;place-items:center;perspective:1100px;touch-action:pan-y;cursor:grab;position:relative;margin:2px auto 0}
+.stage:active{cursor:grabbing}
+.glow{position:absolute;width:72%;height:20%;bottom:11%;border-radius:50%;background:#eaa6bd;filter:blur(42px);opacity:.28}
+.bouquet{width:260px;height:390px;position:relative;transform-style:preserve-3d;transform:rotateX(-7deg) rotateY(0deg);will-change:transform}
+.stem{position:absolute;bottom:12px;width:10px;height:230px;border-radius:50%;background:linear-gradient(90deg,#376b48,#8fba79 42%,#4b8054);transform-origin:bottom;box-shadow:inset -2px 0 3px #315c3d}
+.stem.s1{left:104px;transform:rotate(-9deg) translateZ(-20px);height:245px}
+.stem.s2{left:130px;transform:rotate(2deg) translateZ(15px);height:265px}
+.stem.s3{left:153px;transform:rotate(11deg) translateZ(-8px);height:235px}
+.leaf{position:absolute;width:42px;height:125px;background:linear-gradient(100deg,#3f744c,#9fc77e 48%,#4f8759);border-radius:100% 0 100% 0;transform-origin:bottom;box-shadow:inset -4px -2px 5px #3d7049}
+.leaf:after{content:"";position:absolute;width:2px;height:88%;background:#c2d89a;left:50%;top:5%;transform:rotate(-13deg);opacity:.55}
+.l1{left:88px;bottom:102px;transform:rotate(-42deg) rotateY(-18deg) translateZ(12px)}
+.l2{left:145px;bottom:120px;transform:rotate(37deg) scale(.9) rotateY(20deg)}
+.l3{left:111px;bottom:68px;transform:rotate(-23deg) scale(.72) translateZ(22px)}
+.tulip{position:absolute;width:104px;height:130px;transform-style:preserve-3d;filter:drop-shadow(0 10px 8px #b96e8833)}
+.tulip.one{left:32px;top:10px;transform:rotate(-8deg) translateZ(-20px) scale(.92)}
+.tulip.two{left:115px;top:0;transform:rotate(7deg) translateZ(18px) scale(1.02)}
+.tulip.three{left:80px;top:80px;transform:rotate(2deg) translateZ(45px) scale(1.04)}
+.bud{position:absolute;inset:0;transform-style:preserve-3d}
+.petal{position:absolute;bottom:0;left:50%;width:57px;height:118px;margin-left:-28px;border-radius:54% 54% 42% 42% / 65% 65% 32% 32%;background:linear-gradient(180deg,#e991b1 0%,#f6b7cb 35%,#f9d7d8 70%,#fff0d4 100%);box-shadow:inset 5px 1px 12px #fff8,inset -7px -4px 12px #d77e9b55,0 4px 8px #b9678430;transform-origin:bottom center}
+.petal.mid{height:126px;width:60px;background:linear-gradient(180deg,#e987aa,#f5b6c9 45%,#f9d9d6 75%,#fff0d5)}
+.petal.p1{transform:rotateY(0deg) translateZ(17px) rotateX(-4deg)}
+.petal.p2{transform:rotateY(72deg) translateZ(17px) rotateX(-3deg)}
+.petal.p3{transform:rotateY(144deg) translateZ(17px) rotateX(-3deg)}
+.petal.p4{transform:rotateY(216deg) translateZ(17px) rotateX(-3deg)}
+.petal.p5{transform:rotateY(288deg) translateZ(17px) rotateX(-3deg)}
+.petal.inner{width:44px;height:102px;margin-left:-22px;bottom:6px;background:linear-gradient(180deg,#f3a6bf,#f9c7d2 55%,#fff0d8);box-shadow:inset 4px 0 9px #fff9}
+.bow{position:absolute;left:50%;bottom:55px;width:150px;height:100px;transform:translateX(-50%) translateZ(55px);filter:drop-shadow(0 7px 5px #b76a8040)}
+.loop{position:absolute;top:8px;width:72px;height:65px;background:linear-gradient(145deg,#ffe0e6,#efabc1 65%,#d984a2);border:1px solid #e8a3b7;border-radius:75% 15% 70% 20%;box-shadow:inset 7px 4px 12px #fff9}
+.loop.left{left:0;transform:rotate(16deg)}
+.loop.right{right:0;transform:scaleX(-1) rotate(16deg)}
+.knot{position:absolute;left:61px;top:34px;width:29px;height:29px;border-radius:8px;background:linear-gradient(135deg,#ffe5e9,#df8eaa);z-index:2}
+.tail{position:absolute;top:54px;width:34px;height:61px;background:linear-gradient(100deg,#f7c5d0,#df8ca8);clip-path:polygon(0 0,100% 0,85% 100%,48% 78%,12% 100%);border-radius:4px}
+.tail.a{left:43px;transform:rotate(10deg)}.tail.b{right:34px;transform:rotate(-12deg)}
+.hint{font:12px Arial,sans-serif;color:#c18aa0;letter-spacing:.5px;margin-top:-2px}
+.message{max-width:440px;margin:12px auto 0;padding:0 12px}
+.message h2{font-size:25px;font-weight:400;color:#a95778;margin:0 0 8px}
+.message p{font-size:15px;line-height:1.7;color:#a97889;margin:0}
+button{margin-top:20px;border:1px solid #e8b0c3;background:#fff8fb;color:#b45f80;border-radius:30px;padding:12px 22px;font-size:14px;cursor:pointer;box-shadow:0 5px 18px #d68ca522}
+button:hover{background:#fff0f5}
+.note{display:none;margin:14px auto 0;max-width:390px;padding:16px 20px;background:#ffffffa8;border:1px solid #f3d2df;border-radius:18px;line-height:1.7;font-size:15px;box-shadow:0 8px 30px #d78ca51c}
+.note.show{display:block;animation:fade .6s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.heart{position:fixed;bottom:-25px;color:#e99ab5;opacity:.7;animation:floatUp linear forwards;pointer-events:none;z-index:0}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+footer{font:10px Arial,sans-serif;letter-spacing:2px;color:#ce9bad;margin-top:28px}
+@media(max-width:420px){.stage{min-height:360px;height:55vh}.bouquet{transform:scale(.88) rotateX(-7deg)}.message h2{font-size:23px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">A little garden made with love</div>
+  <h1>For My Jaanu Junni</h1>
+  <p class="subtitle">A bouquet that will never stop blooming 🌷</p>
+  <div class="stage" id="stage" aria-label="Drag to rotate the 3D pink tulip bouquet">
+    <div class="glow"></div>
+    <div class="bouquet" id="bouquet">
+      <div class="stem s1"></div><div class="stem s2"></div><div class="stem s3"></div>
+      <div class="leaf l1"></div><div class="leaf l2"></div><div class="leaf l3"></div>
+      <div class="tulip one"><div class="bud">
+        <i class="petal p1"></i><i class="petal p2"></i><i class="petal p3"></i><i class="petal p4"></i><i class="petal p5"></i><i class="petal inner"></i>
+      </div></div>
+      <div class="tulip two"><div class="bud">
+        <i class="petal p1"></i><i class="petal p2"></i><i class="petal p3"></i><i class="petal p4"></i><i class="petal p5"></i><i class="petal inner"></i>
+      </div></div>
+      <div class="tulip three"><div class="bud">
+        <i class="petal p1"></i><i class="petal p2"></i><i class="petal p3"></i><i class="petal p4"></i><i class="petal p5"></i><i class="petal inner"></i>
+      </div></div>
+      <div class="bow"><div class="loop left"></div><div class="loop right"></div><div class="tail a"></div><div class="tail b"></div><div class="knot"></div></div>
+    </div>
+  </div>
+  <div class="hint">↔ Drag the bouquet to turn it around · touch friendly</div>
+  <section class="message">
+    <h2>For my favourite person 💗</h2>
+    <p>Three little tulips for the one who makes my world a little softer, brighter, and sweeter. If I could, I'd give you a fresh bouquet every day.</p>
+    <button id="noteBtn">Open your little note 💌</button>
+    <div class="note" id="note">Jaanu, just like these tulips, I hope your days keep blooming with happiness. No matter the distance, a little part of my heart is always sending you flowers. <br><br>Always your Supi 💗</div>
+  </section>
+  <footer>MADE WITH LOVE · JUST FOR JUNNI</footer>
+</main>
+<script>
+const stage=document.getElementById('stage'), bouquet=document.getElementById('bouquet');
+let rot=0, tilt=-7, dragging=false, startX=0,startY=0,lastX=0,lastY=0,auto=true;
+function paint(){bouquet.style.transform=`rotateX(${tilt}deg) rotateY(${rot}deg)`;}
+function down(e){dragging=true;auto=false;startX=e.clientX;startY=e.clientY;lastX=e.clientX;lastY=e.clientY;stage.setPointerCapture?.(e.pointerId)}
+function move(e){if(!dragging)return;rot+=(e.clientX-lastX)*.75;tilt=Math.max(-25,Math.min(25,tilt-(e.clientY-lastY)*.35));lastX=e.clientX;lastY=e.clientY;paint()}
+function up(){if(dragging){dragging=false;setTimeout(()=>auto=true,1800)}}
+stage.addEventListener('pointerdown',down);stage.addEventListener('pointermove',move);stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
+function spin(){if(auto&&!dragging){rot+=.18;paint()}requestAnimationFrame(spin)}spin();
+document.getElementById('noteBtn').addEventListener('click',()=>{document.getElementById('note').classList.toggle('show')});
+function heart(){const h=document.createElement('span');h.className='heart';h.textContent=Math.random()>.5?'♡':'✧';h.style.left=Math.random()*100+'vw';h.style.fontSize=(12+Math.random()*18)+'px';h.style.animationDuration=(7+Math.random()*7)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),14500)}
+setInterval(heart,1100);
+</script>
+</body>
+</html>
